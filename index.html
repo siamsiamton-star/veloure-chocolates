@@ -1,0 +1,2658 @@
+<!DOCTYPE html>
+
+<html lang="en">
+
+<head>
+
+```
+<meta charset="UTF-8">
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<meta name="description" content="Veloure Chocolates — handcrafted luxury chocolates made for moments worth remembering.">
+
+<title>Veloure Chocolates | Indulge in Luxury</title>
+
+
+<!-- GOOGLE FONTS -->
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+
+<link rel="preconnect"
+      href="https://fonts.gstatic.com"
+      crossorigin>
+
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=Montserrat:wght@300;400;500;600&display=swap"
+      rel="stylesheet">
+
+
+<style>
+
+    /* =====================================================
+       GLOBAL
+    ===================================================== */
+
+    * {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+    }
+
+    html {
+        scroll-behavior: smooth;
+        scroll-padding-top: 80px;
+    }
+
+    body {
+        font-family: "Montserrat", sans-serif;
+        background: #f8f1e7;
+        color: #2b1710;
+        overflow-x: hidden;
+        width: 100%;
+    }
+
+    img {
+        max-width: 100%;
+    }
+
+    h1,
+    h2,
+    h3 {
+        font-family: "Cormorant Garamond", serif;
+    }
+
+    a {
+        text-decoration: none;
+        color: inherit;
+    }
+
+    button {
+        font-family: inherit;
+        cursor: pointer;
+    }
+
+
+    /* =====================================================
+       NAVBAR
+    ===================================================== */
+
+    nav {
+        position: fixed;
+        top: 0;
+        left: 0;
+        width: 100%;
+        min-height: 80px;
+
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+
+        padding: 0 7%;
+
+        background: rgba(36, 18, 12, 0.96);
+
+        backdrop-filter: blur(10px);
+
+        color: #f7ead7;
+
+        z-index: 1000;
+    }
+
+
+    .logo {
+        font-family: "Cormorant Garamond", serif;
+        font-size: 30px;
+        font-weight: 700;
+        letter-spacing: 2px;
+        white-space: nowrap;
+    }
+
+
+    .logo span {
+        color: #c89b52;
+    }
+
+
+    .nav-links {
+        display: flex;
+        align-items: center;
+        gap: 25px;
+    }
+
+
+    .nav-links a {
+        font-size: 13px;
+        transition: 0.3s;
+    }
+
+
+    .nav-links a:hover {
+        color: #d6ae68;
+    }
+
+
+    .nav-button {
+        padding: 10px 18px;
+
+        border: 1px solid #c89b52;
+
+        background: transparent;
+
+        color: #f7ead7;
+
+        transition: 0.3s;
+    }
+
+
+    .nav-button:hover {
+        background: #c89b52;
+        color: #24120c;
+    }
+
+
+    /* MOBILE MENU BUTTON */
+
+    .menu-toggle {
+        display: none;
+
+        border: 1px solid #c89b52;
+
+        background: transparent;
+
+        color: #f7ead7;
+
+        width: 42px;
+        height: 42px;
+
+        font-size: 21px;
+    }
+
+
+    /* =====================================================
+       MOBILE MENU
+    ===================================================== */
+
+    .mobile-menu {
+        display: none;
+
+        position: fixed;
+
+        top: 80px;
+        left: 0;
+
+        width: 100%;
+
+        background: #24120c;
+
+        padding: 20px 7% 25px;
+
+        z-index: 999;
+
+        border-top: 1px solid rgba(200, 155, 82, 0.25);
+
+        box-shadow: 0 15px 30px rgba(0, 0, 0, 0.25);
+    }
+
+
+    .mobile-menu.active {
+        display: block;
+    }
+
+
+    .mobile-menu a {
+        display: block;
+
+        padding: 14px 0;
+
+        color: #f7ead7;
+
+        font-size: 13px;
+
+        border-bottom: 1px solid rgba(255,255,255,0.08);
+    }
+
+
+    .mobile-menu a:last-child {
+        border-bottom: none;
+    }
+
+
+    /* =====================================================
+       HERO
+    ===================================================== */
+
+    .hero {
+        min-height: 100vh;
+
+        display: flex;
+
+        align-items: center;
+
+        padding: 120px 10% 60px;
+
+        background:
+            linear-gradient(
+                90deg,
+                rgba(31, 15, 10, 0.94),
+                rgba(31, 15, 10, 0.55)
+            ),
+
+            url("https://images.unsplash.com/photo-1548907040-4d42e4d3a7b7?auto=format&fit=crop&w=1800&q=80");
+
+        background-size: cover;
+
+        background-position: center;
+
+        color: #fff5e8;
+    }
+
+
+    .hero-content {
+        max-width: 700px;
+
+        animation: fadeUp 1s ease;
+    }
+
+
+    .hero .small-title {
+        letter-spacing: 5px;
+
+        font-size: 12px;
+
+        color: #d6ae68;
+
+        margin-bottom: 20px;
+    }
+
+
+    .hero h1 {
+        font-size: clamp(70px, 11vw, 150px);
+
+        line-height: 0.8;
+
+        letter-spacing: 4px;
+    }
+
+
+    .hero h1 span {
+        color: #d6ae68;
+    }
+
+
+    .hero h2 {
+        font-size: 35px;
+
+        margin-top: 15px;
+    }
+
+
+    .hero-description {
+        max-width: 520px;
+
+        margin-top: 30px;
+
+        font-size: 16px;
+
+        line-height: 1.8;
+
+        color: #eadccc;
+    }
+
+
+    .hero-buttons {
+        display: flex;
+
+        gap: 15px;
+
+        margin-top: 35px;
+
+        flex-wrap: wrap;
+    }
+
+
+    .primary-btn,
+    .secondary-btn {
+        padding: 15px 27px;
+
+        font-size: 12px;
+
+        letter-spacing: 1px;
+
+        transition: 0.3s;
+    }
+
+
+    .primary-btn {
+        background: #c89b52;
+
+        color: #24120c;
+
+        border: 1px solid #c89b52;
+    }
+
+
+    .primary-btn:hover {
+        transform: translateY(-3px);
+
+        background: #e0bb79;
+    }
+
+
+    .secondary-btn {
+        background: transparent;
+
+        color: white;
+
+        border: 1px solid #f1dfc6;
+    }
+
+
+    .secondary-btn:hover {
+        background: #fff4e5;
+
+        color: #2b1710;
+    }
+
+
+    /* =====================================================
+       GENERAL SECTIONS
+    ===================================================== */
+
+    section {
+        padding: 100px 9%;
+    }
+
+
+    .section-title {
+        text-align: center;
+
+        margin-bottom: 55px;
+    }
+
+
+    .section-title p {
+        color: #a1743d;
+
+        font-size: 11px;
+
+        letter-spacing: 4px;
+
+        margin-bottom: 12px;
+    }
+
+
+    .section-title h2 {
+        font-size: clamp(42px, 5vw, 65px);
+    }
+
+
+    /* =====================================================
+       COLLECTIONS
+    ===================================================== */
+
+    .collections {
+        background: #f8f1e7;
+    }
+
+
+    .collection-grid {
+        display: grid;
+
+        grid-template-columns: repeat(4, 1fr);
+
+        gap: 22px;
+    }
+
+
+    .collection-card {
+        position: relative;
+
+        height: 420px;
+
+        overflow: hidden;
+
+        border-radius: 3px;
+
+        display: flex;
+
+        align-items: flex-end;
+
+        background-size: cover;
+
+        background-position: center;
+
+        transition: 0.5s;
+    }
+
+
+    .collection-card:hover {
+        transform: translateY(-8px);
+    }
+
+
+    .collection-card::before {
+        content: "";
+
+        position: absolute;
+
+        inset: 0;
+
+        background:
+            linear-gradient(
+                transparent,
+                rgba(25, 12, 7, 0.95)
+            );
+    }
+
+
+    .collection-content {
+        position: relative;
+
+        z-index: 2;
+
+        padding: 30px;
+
+        color: white;
+    }
+
+
+    .collection-content h3 {
+        font-size: 36px;
+
+        margin-bottom: 10px;
+    }
+
+
+    .collection-content p {
+        font-size: 13px;
+
+        line-height: 1.7;
+
+        margin-bottom: 20px;
+
+        color: #ead9c4;
+    }
+
+
+    .collection-content a {
+        font-size: 11px;
+
+        color: #d6ae68;
+
+        letter-spacing: 1px;
+    }
+
+
+    .dark {
+        background-image:
+            url("https://images.unsplash.com/photo-1575377427642-087cf684f29d?auto=format&fit=crop&w=800&q=80");
+    }
+
+
+    .milk {
+        background-image:
+            url("https://images.unsplash.com/photo-1578985545062-69928b1d9587?auto=format&fit=crop&w=800&q=80");
+    }
+
+
+    .truffles {
+        background-image:
+            url("https://images.unsplash.com/photo-1606312619070-d48b4c652a52?auto=format&fit=crop&w=800&q=80");
+    }
+
+
+    .gifts {
+        background-image:
+            url("https://images.unsplash.com/photo-1549007994-cb92caebd54b?auto=format&fit=crop&w=800&q=80");
+    }
+
+
+    /* =====================================================
+       PRODUCTS
+    ===================================================== */
+
+    .products {
+        background: #2a160f;
+
+        color: #fff5e8;
+    }
+
+
+    .products .section-title p {
+        color: #d6ae68;
+    }
+
+
+    .product-grid {
+        display: grid;
+
+        grid-template-columns: repeat(4, 1fr);
+
+        gap: 25px;
+    }
+
+
+    .product-card {
+        background: #3a2118;
+
+        padding: 15px;
+
+        transition: 0.4s;
+
+        min-width: 0;
+    }
+
+
+    .product-card:hover {
+        transform: translateY(-8px);
+    }
+
+
+    .product-image {
+        height: 280px;
+
+        overflow: hidden;
+    }
+
+
+    .product-image img {
+        width: 100%;
+
+        height: 100%;
+
+        object-fit: cover;
+
+        transition: 0.5s;
+    }
+
+
+    .product-card:hover img {
+        transform: scale(1.08);
+    }
+
+
+    .product-info {
+        padding: 22px 10px 10px;
+    }
+
+
+    .rating {
+        color: #d6ae68;
+
+        font-size: 13px;
+
+        margin-bottom: 10px;
+    }
+
+
+    .product-info h3 {
+        font-size: 30px;
+
+        margin-bottom: 8px;
+    }
+
+
+    .product-info p {
+        color: #d9c7b7;
+
+        font-size: 12px;
+
+        line-height: 1.6;
+
+        min-height: 55px;
+    }
+
+
+    .product-bottom {
+        display: flex;
+
+        justify-content: space-between;
+
+        align-items: center;
+
+        gap: 10px;
+
+        margin-top: 20px;
+    }
+
+
+    .price {
+        color: #d6ae68;
+
+        font-weight: 600;
+    }
+
+
+    .cart-btn {
+        border: 1px solid #c89b52;
+
+        background: transparent;
+
+        color: #fff5e8;
+
+        padding: 10px 13px;
+
+        font-size: 11px;
+
+        transition: 0.3s;
+    }
+
+
+    .cart-btn:hover {
+        background: #c89b52;
+
+        color: #2a160f;
+    }
+
+
+    /* =====================================================
+       OUR STORY
+    ===================================================== */
+
+    .about {
+        display: grid;
+
+        grid-template-columns: 1fr 1fr;
+
+        gap: 70px;
+
+        align-items: center;
+    }
+
+
+    .about-image img {
+        width: 100%;
+
+        height: 600px;
+
+        object-fit: cover;
+    }
+
+
+    .about-content .small-title {
+        color: #a1743d;
+
+        letter-spacing: 4px;
+
+        font-size: 11px;
+
+        margin-bottom: 15px;
+    }
+
+
+    .about-content h2 {
+        font-size: clamp(48px, 6vw, 75px);
+
+        line-height: 0.95;
+
+        margin-bottom: 25px;
+    }
+
+
+    .about-content p {
+        line-height: 1.9;
+
+        color: #654b3d;
+
+        margin-bottom: 18px;
+
+        font-size: 14px;
+    }
+
+
+    .story-highlight {
+        border-left: 3px solid #c89b52;
+
+        padding-left: 20px;
+
+        margin: 25px 0;
+    }
+
+
+    /* =====================================================
+       TEAM
+    ===================================================== */
+
+    .team {
+        background: #efe3d3;
+    }
+
+
+    .team-grid {
+        display: grid;
+
+        grid-template-columns: repeat(4, 1fr);
+
+        gap: 25px;
+    }
+
+
+    .team-card {
+        background: #fff9f1;
+
+        padding: 45px 25px;
+
+        text-align: center;
+
+        transition: 0.4s;
+
+        min-width: 0;
+    }
+
+
+    .team-card:hover {
+        transform: translateY(-8px);
+
+        box-shadow:
+            0 20px 40px rgba(54, 29, 18, 0.12);
+    }
+
+
+    .profile-image {
+        width: 120px;
+
+        height: 120px;
+
+        margin: 0 auto 25px;
+
+        border-radius: 50%;
+
+        object-fit: cover;
+
+        display: block;
+
+        border: 4px solid #c89b52;
+
+        box-shadow:
+            0 8px 20px rgba(60, 30, 15, 0.2);
+    }
+
+
+    .profile-circle {
+        width: 120px;
+
+        height: 120px;
+
+        margin: 0 auto 25px;
+
+        border-radius: 50%;
+
+        background:
+            linear-gradient(
+                135deg,
+                #c89b52,
+                #4a291b
+            );
+
+        display: flex;
+
+        align-items: center;
+
+        justify-content: center;
+
+        color: #fff8ef;
+
+        font-family: "Cormorant Garamond", serif;
+
+        font-size: 40px;
+
+        border: 4px solid #c89b52;
+    }
+
+
+    .team-card h3 {
+        font-size: 30px;
+
+        margin-bottom: 7px;
+    }
+
+
+    .team-card span {
+        display: block;
+
+        color: #a1743d;
+
+        font-size: 11px;
+
+        letter-spacing: 2px;
+
+        margin-bottom: 15px;
+    }
+
+
+    .team-card p {
+        font-size: 12px;
+
+        line-height: 1.7;
+
+        color: #654b3d;
+    }
+
+
+    /* =====================================================
+       VALUES
+    ===================================================== */
+
+    .values {
+        background: #f8f1e7;
+    }
+
+
+    .values-grid {
+        display: grid;
+
+        grid-template-columns: repeat(3, 1fr);
+
+        gap: 25px;
+    }
+
+
+    .value-card {
+        padding: 40px 30px;
+
+        text-align: center;
+
+        border: 1px solid #d9c7b7;
+
+        background: #fffaf3;
+
+        transition: 0.3s;
+    }
+
+
+    .value-card:hover {
+        transform: translateY(-6px);
+
+        border-color: #c89b52;
+    }
+
+
+    .value-icon {
+        font-size: 35px;
+
+        margin-bottom: 15px;
+    }
+
+
+    .value-card h3 {
+        font-size: 30px;
+
+        margin-bottom: 12px;
+    }
+
+
+    .value-card p {
+        color: #654b3d;
+
+        font-size: 13px;
+
+        line-height: 1.8;
+    }
+
+
+    /* =====================================================
+       GIFT SECTION
+    ===================================================== */
+
+    .gift-section {
+        min-height: 500px;
+
+        display: flex;
+
+        align-items: center;
+
+        background:
+            linear-gradient(
+                90deg,
+                rgba(30, 14, 9, 0.88),
+                rgba(30, 14, 9, 0.35)
+            ),
+
+            url("https://images.unsplash.com/photo-1606312619070-d48b4c652a52?auto=format&fit=crop&w=1800&q=80");
+
+        background-size: cover;
+
+        background-position: center;
+
+        color: white;
+    }
+
+
+    .gift-content {
+        max-width: 650px;
+    }
+
+
+    .gift-content .small-title {
+        color: #d6ae68;
+
+        letter-spacing: 4px;
+
+        font-size: 11px;
+
+        margin-bottom: 15px;
+    }
+
+
+    .gift-content h2 {
+        font-size: clamp(55px, 7vw, 90px);
+
+        line-height: 0.9;
+    }
+
+
+    .gift-content p {
+        margin: 25px 0;
+
+        line-height: 1.8;
+
+        color: #e9d7c3;
+
+        max-width: 500px;
+    }
+
+
+    /* =====================================================
+       NEWSLETTER
+    ===================================================== */
+
+    .newsletter {
+        text-align: center;
+
+        background: #d8c3a5;
+    }
+
+
+    .newsletter h2 {
+        font-size: clamp(45px, 6vw, 70px);
+    }
+
+
+    .newsletter p {
+        margin: 15px auto 30px;
+
+        max-width: 600px;
+
+        font-size: 13px;
+
+        line-height: 1.8;
+    }
+
+
+    .newsletter-form {
+        display: flex;
+
+        max-width: 600px;
+
+        margin: auto;
+    }
+
+
+    .newsletter-form input {
+        flex: 1;
+
+        min-width: 0;
+
+        padding: 17px;
+
+        border: 1px solid #4a291b;
+
+        background: #fdf8f0;
+
+        outline: none;
+
+        font-family: inherit;
+    }
+
+
+    .newsletter-form input:focus {
+        border-color: #c89b52;
+    }
+
+
+    .newsletter-form button {
+        padding: 0 28px;
+
+        border: none;
+
+        background: #2a160f;
+
+        color: #fff5e8;
+
+        letter-spacing: 1px;
+
+        font-size: 11px;
+    }
+
+
+    .newsletter-message {
+        margin-top: 15px;
+
+        font-size: 13px;
+
+        font-weight: 500;
+    }
+
+
+    /* =====================================================
+       FOOTER
+    ===================================================== */
+
+    footer {
+        background: #1d0e09;
+
+        color: #eadbc8;
+
+        padding: 70px 9% 25px;
+    }
+
+
+    .footer-top {
+        display: grid;
+
+        grid-template-columns: 2fr 1fr 1fr;
+
+        gap: 50px;
+
+        padding-bottom: 50px;
+    }
+
+
+    .footer-brand h2 {
+        font-size: 45px;
+
+        letter-spacing: 2px;
+    }
+
+
+    .footer-brand h2 span {
+        color: #c89b52;
+    }
+
+
+    .footer-brand p {
+        margin-top: 15px;
+
+        font-size: 13px;
+
+        line-height: 1.8;
+
+        max-width: 400px;
+
+        color: #bda896;
+    }
+
+
+    .footer-links h3 {
+        font-size: 25px;
+
+        margin-bottom: 20px;
+    }
+
+
+    .footer-links a {
+        display: block;
+
+        font-size: 12px;
+
+        color: #bda896;
+
+        margin-bottom: 12px;
+
+        transition: 0.3s;
+    }
+
+
+    .footer-links a:hover {
+        color: #d6ae68;
+    }
+
+
+    .footer-bottom {
+        border-top: 1px solid #4a2b20;
+
+        padding-top: 25px;
+
+        text-align: center;
+
+        color: #8f7768;
+
+        font-size: 11px;
+    }
+
+
+    /* =====================================================
+       ANIMATION
+    ===================================================== */
+
+    @keyframes fadeUp {
+
+        from {
+            opacity: 0;
+            transform: translateY(30px);
+        }
+
+        to {
+            opacity: 1;
+            transform: translateY(0);
+        }
+
+    }
+
+
+    /* =====================================================
+       TABLET
+    ===================================================== */
+
+    @media (max-width: 1050px) {
+
+        .collection-grid,
+        .product-grid,
+        .team-grid {
+            grid-template-columns: repeat(2, 1fr);
+        }
+
+        .values-grid {
+            grid-template-columns: repeat(2, 1fr);
+        }
+
+        .nav-links {
+            gap: 14px;
+        }
+
+    }
+
+
+    /* =====================================================
+       MOBILE NAV + TABLET
+    ===================================================== */
+
+    @media (max-width: 800px) {
+
+        nav {
+            min-height: 70px;
+            padding: 0 5%;
+        }
+
+
+        .logo {
+            font-size: 27px;
+        }
+
+
+        .nav-links {
+            display: none;
+        }
+
+
+        .menu-toggle {
+            display: block;
+        }
+
+
+        .mobile-menu {
+            top: 70px;
+        }
+
+
+        .about {
+            grid-template-columns: 1fr;
+
+            gap: 45px;
+        }
+
+
+        .about-image img {
+            height: 450px;
+        }
+
+
+        .footer-top {
+            grid-template-columns: 1fr;
+
+            gap: 40px;
+        }
+
+    }
+
+
+    /* =====================================================
+       PHONE
+    ===================================================== */
+
+    @media (max-width: 600px) {
+
+        section {
+            padding: 70px 6%;
+        }
+
+
+        /* HERO */
+
+        .hero {
+            min-height: 100svh;
+
+            padding:
+                120px
+                7%
+                60px;
+
+            background-position: 62% center;
+        }
+
+
+        .hero-content {
+            width: 100%;
+        }
+
+
+        .hero .small-title {
+            font-size: 9px;
+
+            letter-spacing: 3px;
+
+            margin-bottom: 17px;
+        }
+
+
+        .hero h1 {
+            font-size: clamp(58px, 18vw, 85px);
+
+            letter-spacing: 2px;
+        }
+
+
+        .hero h2 {
+            font-size: 27px;
+
+            margin-top: 12px;
+        }
+
+
+        .hero-description {
+            font-size: 13px;
+
+            line-height: 1.7;
+
+            margin-top: 22px;
+        }
+
+
+        .hero-buttons {
+            flex-direction: column;
+
+            width: 100%;
+
+            margin-top: 28px;
+        }
+
+
+        .primary-btn,
+        .secondary-btn {
+            width: 100%;
+
+            padding: 15px 18px;
+
+            text-align: center;
+        }
+
+
+        /* SECTION TITLES */
+
+        .section-title {
+            margin-bottom: 38px;
+        }
+
+
+        .section-title p {
+            font-size: 9px;
+
+            letter-spacing: 3px;
+        }
+
+
+        .section-title h2 {
+            font-size: 43px;
+        }
+
+
+        /* COLLECTIONS */
+
+        .collection-grid {
+            grid-template-columns: 1fr;
+
+            gap: 18px;
+        }
+
+
+        .collection-card {
+            height: 380px;
+        }
+
+
+        .collection-content {
+            padding: 25px;
+        }
+
+
+        .collection-content h3 {
+            font-size: 32px;
+        }
+
+
+        /* PRODUCTS */
+
+        .product-grid {
+            grid-template-columns: 1fr;
+
+            gap: 22px;
+        }
+
+
+        .product-image {
+            height: 300px;
+        }
+
+
+        .product-info h3 {
+            font-size: 29px;
+        }
+
+
+        .product-info p {
+            min-height: auto;
+        }
+
+
+        .product-bottom {
+            margin-top: 18px;
+        }
+
+
+        /* STORY */
+
+        .about-image img {
+            height: 380px;
+        }
+
+
+        .about-content h2 {
+            font-size: 48px;
+        }
+
+
+        .about-content p {
+            font-size: 13px;
+
+            line-height: 1.8;
+        }
+
+
+        /* TEAM */
+
+        .team-grid {
+            grid-template-columns: 1fr;
+
+            gap: 18px;
+        }
+
+
+        .team-card {
+            padding: 35px 25px;
+        }
+
+
+        .team-card h3 {
+            font-size: 28px;
+        }
+
+
+        /* VALUES */
+
+        .values-grid {
+            grid-template-columns: 1fr;
+
+            gap: 18px;
+        }
+
+
+        .value-card {
+            padding: 35px 25px;
+        }
+
+
+        /* GIFT */
+
+        .gift-section {
+            min-height: 520px;
+
+            padding: 75px 7%;
+
+            background-position: 60% center;
+        }
+
+
+        .gift-content h2 {
+            font-size: 57px;
+        }
+
+
+        .gift-content p {
+            font-size: 13px;
+        }
+
+
+        /* NEWSLETTER */
+
+        .newsletter h2 {
+            font-size: 45px;
+
+            line-height: 1;
+        }
+
+
+        .newsletter-form {
+            flex-direction: column;
+
+            gap: 10px;
+
+            width: 100%;
+        }
+
+
+        .newsletter-form input {
+            width: 100%;
+
+            padding: 16px;
+        }
+
+
+        .newsletter-form button {
+            width: 100%;
+
+            padding: 17px;
+        }
+
+
+        /* FOOTER */
+
+        footer {
+            padding: 60px 7% 25px;
+        }
+
+
+        .footer-brand h2 {
+            font-size: 40px;
+        }
+
+
+        .footer-links h3 {
+            font-size: 23px;
+        }
+
+    }
+
+
+    /* =====================================================
+       VERY SMALL PHONES
+    ===================================================== */
+
+    @media (max-width: 380px) {
+
+        .logo {
+            font-size: 24px;
+        }
+
+
+        .hero h1 {
+            font-size: 55px;
+        }
+
+
+        .hero h2 {
+            font-size: 24px;
+        }
+
+
+        .collection-card {
+            height: 350px;
+        }
+
+
+        .collection-content h3 {
+            font-size: 29px;
+        }
+
+
+        .gift-content h2 {
+            font-size: 49px;
+        }
+
+    }
+
+</style>
+```
+
+</head>
+
+<body>
+
+<!-- =====================================================
+     NAVBAR
+===================================================== -->
+
+<nav>
+
+```
+<div class="logo">
+    VE<span>LOURE</span>
+</div>
+
+
+<div class="nav-links">
+
+    <a href="#home">Home</a>
+
+    <a href="#collection">Collection</a>
+
+    <a href="#products">Best Sellers</a>
+
+    <a href="#story">Our Story</a>
+
+    <a href="#team">Our Team</a>
+
+    <a href="#contact">Contact</a>
+
+    <a href="#products">
+        <button class="nav-button">
+            SHOP NOW
+        </button>
+    </a>
+
+</div>
+
+
+<!-- MOBILE MENU BUTTON -->
+
+<button
+    class="menu-toggle"
+    onclick="toggleMenu()"
+    aria-label="Open navigation menu">
+
+    ☰
+
+</button>
+```
+
+</nav>
+
+<!-- =====================================================
+     MOBILE MENU
+===================================================== -->
+
+<div class="mobile-menu" id="mobileMenu">
+
+```
+<a href="#home" onclick="closeMenu()">
+    Home
+</a>
+
+<a href="#collection" onclick="closeMenu()">
+    Collection
+</a>
+
+<a href="#products" onclick="closeMenu()">
+    Best Sellers
+</a>
+
+<a href="#story" onclick="closeMenu()">
+    Our Story
+</a>
+
+<a href="#team" onclick="closeMenu()">
+    Our Team
+</a>
+
+<a href="#contact" onclick="closeMenu()">
+    Contact
+</a>
+
+<a href="#products" onclick="closeMenu()">
+    SHOP NOW
+</a>
+```
+
+</div>
+
+<!-- =====================================================
+     HERO
+===================================================== -->
+
+<section class="hero" id="home">
+
+```
+<div class="hero-content">
+
+    <p class="small-title">
+        HANDCRAFTED LUXURY
+    </p>
+
+
+    <h1>
+        VE<span>LOURE</span>
+    </h1>
+
+
+    <h2>
+        CHOCOLATES
+    </h2>
+
+
+    <p class="hero-description">
+
+        Discover a world of rich flavours,
+        handcrafted chocolates and unforgettable
+        moments.
+
+        Every creation is made to feel like
+        a little luxury in your day.
+
+    </p>
+
+
+    <div class="hero-buttons">
+
+        <a href="#products">
+            <button class="primary-btn">
+                SHOP COLLECTION
+            </button>
+        </a>
+
+
+        <a href="#story">
+            <button class="secondary-btn">
+                DISCOVER OUR STORY
+            </button>
+        </a>
+
+    </div>
+
+</div>
+```
+
+</section>
+
+<!-- =====================================================
+     COLLECTION
+===================================================== -->
+
+<section class="collections" id="collection">
+
+```
+<div class="section-title">
+
+    <p>
+        EXPLORE VELOURE
+    </p>
+
+    <h2>
+        Our Collection
+    </h2>
+
+</div>
+
+
+<div class="collection-grid">
+
+
+    <div class="collection-card dark">
+
+        <div class="collection-content">
+
+            <h3>
+                Dark Collection
+            </h3>
+
+            <p>
+                Rich, bold and intense chocolates
+                created for true cocoa lovers.
+            </p>
+
+            <a href="#products">
+                EXPLORE COLLECTION →
+            </a>
+
+        </div>
+
+    </div>
+
+
+
+    <div class="collection-card milk">
+
+        <div class="collection-content">
+
+            <h3>
+                Milk Collection
+            </h3>
+
+            <p>
+                Smooth, creamy and irresistibly
+                indulgent chocolate creations.
+            </p>
+
+            <a href="#products">
+                EXPLORE COLLECTION →
+            </a>
+
+        </div>
+
+    </div>
+
+
+
+    <div class="collection-card truffles">
+
+        <div class="collection-content">
+
+            <h3>
+                Signature Truffles
+            </h3>
+
+            <p>
+                Handcrafted truffles designed
+                for unforgettable moments.
+            </p>
+
+            <a href="#products">
+                EXPLORE COLLECTION →
+            </a>
+
+        </div>
+
+    </div>
+
+
+
+    <div class="collection-card gifts">
+
+        <div class="collection-content">
+
+            <h3>
+                Gift Collection
+            </h3>
+
+            <p>
+                Beautifully presented chocolate
+                gifts for every special occasion.
+            </p>
+
+            <a href="#products">
+                EXPLORE COLLECTION →
+            </a>
+
+        </div>
+
+    </div>
+
+
+</div>
+```
+
+</section>
+
+<!-- =====================================================
+     PRODUCTS
+===================================================== -->
+
+<section class="products" id="products">
+
+```
+<div class="section-title">
+
+    <p>
+        FAVOURITES
+    </p>
+
+    <h2>
+        Best Sellers
+    </h2>
+
+</div>
+
+
+<div class="product-grid">
+
+
+    <!-- PRODUCT 1 -->
+
+    <div class="product-card">
+
+        <div class="product-image">
+
+            <img
+                src="https://images.unsplash.com/photo-1575377427642-087cf684f29d?auto=format&fit=crop&w=800&q=80"
+                alt="Velvet Dark Truffle"
+            >
+
+        </div>
+
+
+        <div class="product-info">
+
+            <div class="rating">
+                ★★★★★
+            </div>
+
+            <h3>
+                Velvet Dark Truffle
+            </h3>
+
+            <p>
+                Rich dark chocolate with a
+                smooth and luxurious centre.
+            </p>
+
+
+            <div class="product-bottom">
+
+                <span class="price">
+                    ₹299
+                </span>
+
+                <button
+                    class="cart-btn"
+                    onclick="addToCart('Velvet Dark Truffle')">
+
+                    ADD TO CART
+
+                </button>
+
+            </div>
+
+        </div>
+
+    </div>
+
+
+
+    <!-- PRODUCT 2 -->
+
+    <div class="product-card">
+
+        <div class="product-image">
+
+            <img
+                src="https://images.unsplash.com/photo-1606312619070-d48b4c652a52?auto=format&fit=crop&w=800&q=80"
+                alt="Hazelnut Royale"
+            >
+
+        </div>
+
+
+        <div class="product-info">
+
+            <div class="rating">
+                ★★★★★
+            </div>
+
+            <h3>
+                Hazelnut Royale
+            </h3>
+
+            <p>
+                Creamy chocolate paired with
+                delicious roasted hazelnuts.
+            </p>
+
+
+            <div class="product-bottom">
+
+                <span class="price">
+                    ₹349
+                </span>
+
+                <button
+                    class="cart-btn"
+                    onclick="addToCart('Hazelnut Royale')">
+
+                    ADD TO CART
+
+                </button>
+
+            </div>
+
+        </div>
+
+    </div>
+
+
+
+    <!-- PRODUCT 3 -->
+
+    <div class="product-card">
+
+        <div class="product-image">
+
+            <img
+                src="https://images.unsplash.com/photo-1549007994-cb92caebd54b?auto=format&fit=crop&w=800&q=80"
+                alt="Caramel Noir"
+            >
+
+        </div>
+
+
+        <div class="product-info">
+
+            <div class="rating">
+                ★★★★★
+            </div>
+
+            <h3>
+                Caramel Noir
+            </h3>
+
+            <p>
+                Smooth golden caramel wrapped
+                in premium dark chocolate.
+            </p>
+
+
+            <div class="product-bottom">
+
+                <span class="price">
+                    ₹329
+                </span>
+
+                <button
+                    class="cart-btn"
+                    onclick="addToCart('Caramel Noir')">
+
+                    ADD TO CART
+
+                </button>
+
+            </div>
+
+        </div>
+
+    </div>
+
+
+
+    <!-- PRODUCT 4 -->
+
+    <div class="product-card">
+
+        <div class="product-image">
+
+            <img
+                src="https://images.unsplash.com/photo-1578985545062-69928b1d9587?auto=format&fit=crop&w=800&q=80"
+                alt="Strawberry Velvet"
+            >
+
+        </div>
+
+
+        <div class="product-info">
+
+            <div class="rating">
+                ★★★★★
+            </div>
+
+            <h3>
+                Strawberry Velvet
+            </h3>
+
+            <p>
+                Delicate strawberry flavours
+                covered in creamy chocolate.
+            </p>
+
+
+            <div class="product-bottom">
+
+                <span class="price">
+                    ₹319
+                </span>
+
+                <button
+                    class="cart-btn"
+                    onclick="addToCart('Strawberry Velvet')">
+
+                    ADD TO CART
+
+                </button>
+
+            </div>
+
+        </div>
+
+    </div>
+
+
+</div>
+```
+
+</section>
+
+<!-- =====================================================
+     OUR STORY
+===================================================== -->
+
+<section class="about" id="story">
+
+```
+<div class="about-image">
+
+    <img
+        src="https://images.unsplash.com/photo-1481391032119-d89fee407e44?auto=format&fit=crop&w=1000&q=80"
+        alt="Veloure Chocolates"
+    >
+
+</div>
+
+
+<div class="about-content">
+
+    <p class="small-title">
+        OUR STORY
+    </p>
+
+
+    <h2>
+        Crafted for Moments Worth Remembering
+    </h2>
+
+
+    <p>
+
+        Veloure Chocolates was created from a simple
+        idea: chocolate should be more than something
+        you eat.
+
+        It should be an experience.
+
+    </p>
+
+
+    <p>
+
+        Our vision is to bring together rich flavours,
+        beautiful presentation and thoughtful craftsmanship
+        to create chocolates that make ordinary moments
+        feel extraordinary.
+
+    </p>
+
+
+    <div class="story-highlight">
+
+        <p>
+
+            From the first idea to the final creation,
+            every part of Veloure is built around
+            creativity, quality and a love for chocolate.
+
+        </p>
+
+    </div>
+
+
+    <p>
+
+        Whether you're treating yourself, sharing a box
+        with friends or celebrating someone special,
+        Veloure is made to become part of the moment.
+
+    </p>
+
+
+    <button
+        class="primary-btn"
+        onclick="scrollToSection('team')">
+
+        MEET THE TEAM
+
+    </button>
+
+</div>
+```
+
+</section>
+
+<!-- =====================================================
+     TEAM
+===================================================== -->
+
+<section class="team" id="team">
+
+```
+<div class="section-title">
+
+    <p>
+        THE PEOPLE BEHIND VELOURE
+    </p>
+
+    <h2>
+        Meet Our Team
+    </h2>
+
+</div>
+
+
+<div class="team-grid">
+
+
+    <!-- ABU BAKR -->
+
+    <div class="team-card">
+
+        <div class="profile-circle">
+            A
+        </div>
+
+        <h3>
+            Abu Bakr
+        </h3>
+
+        <span>
+            TEAM MEMBER
+        </span>
+
+        <p>
+
+            A valued part of the Veloure Chocolates
+            team, contributing ideas, creativity and
+            dedication toward building the brand.
+
+        </p>
+
+    </div>
+
+
+
+    <!-- SUTLIANSIAM -->
+
+    <div class="team-card">
+
+        <img
+            src="sutliansiam.jpg.jpeg.jpeg"
+            alt="Sutliansiam Tonsing"
+            class="profile-image"
+        >
+
+        <h3>
+            Sutliansiam Tonsing
+        </h3>
+
+        <span>
+            TEAM MEMBER
+        </span>
+
+        <p>
+
+            Bringing creativity, innovation and ambition
+            to the Veloure Chocolates project while
+            helping shape its identity, vision and
+            overall experience.
+
+        </p>
+
+    </div>
+
+
+
+    <!-- SYED AAMIR ALI -->
+
+    <div class="team-card">
+
+        <div class="profile-circle">
+            S
+        </div>
+
+        <h3>
+            Syed Aamir Ali
+        </h3>
+
+        <span>
+            TEAM MEMBER
+        </span>
+
+        <p>
+
+            Helping shape the identity and development
+            of Veloure Chocolates through teamwork,
+            creativity and dedication.
+
+        </p>
+
+    </div>
+
+
+
+    <!-- SRINJOY SAHA -->
+
+    <div class="team-card">
+
+        <div class="profile-circle">
+            S
+        </div>
+
+        <h3>
+            Srinjoy Saha
+        </h3>
+
+        <span>
+            TEAM MEMBER
+        </span>
+
+        <p>
+
+            Working alongside the team to develop,
+            improve and bring the Veloure Chocolates
+            concept to life.
+
+        </p>
+
+    </div>
+
+
+</div>
+```
+
+</section>
+
+<!-- =====================================================
+     OUR VALUES
+===================================================== -->
+
+<section class="values">
+
+```
+<div class="section-title">
+
+    <p>
+        WHAT WE BELIEVE IN
+    </p>
+
+    <h2>
+        The Veloure Standard
+    </h2>
+
+</div>
+
+
+<div class="values-grid">
+
+
+    <div class="value-card">
+
+        <div class="value-icon">
+            🍫
+        </div>
+
+        <h3>
+            Quality
+        </h3>
+
+        <p>
+
+            We believe every chocolate should feel
+            special, from its flavour to its presentation.
+
+        </p>
+
+    </div>
+
+
+
+    <div class="value-card">
+
+        <div class="value-icon">
+            ✨
+        </div>
+
+        <h3>
+            Creativity
+        </h3>
+
+        <p>
+
+            We love turning classic chocolate ideas
+            into something fresh, elegant and memorable.
+
+        </p>
+
+    </div>
+
+
+
+    <div class="value-card">
+
+        <div class="value-icon">
+            ❤️
+        </div>
+
+        <h3>
+            Passion
+        </h3>
+
+        <p>
+
+            Veloure is built around a genuine love
+            for creating experiences people remember.
+
+        </p>
+
+    </div>
+
+
+</div>
+```
+
+</section>
+
+<!-- =====================================================
+     GIFT SECTION
+===================================================== -->
+
+<section class="gift-section">
+
+```
+<div class="gift-content">
+
+    <p class="small-title">
+        MAKE IT SPECIAL
+    </p>
+
+
+    <h2>
+        Give the Gift of Veloure
+    </h2>
+
+
+    <p>
+
+        Celebrate life's sweetest moments with
+        beautifully crafted chocolates made to be
+        shared, remembered and enjoyed.
+
+    </p>
+
+
+    <a href="#products">
+
+        <button class="primary-btn">
+            EXPLORE GIFT BOXES
+        </button>
+
+    </a>
+
+</div>
+```
+
+</section>
+
+<!-- =====================================================
+     NEWSLETTER
+===================================================== -->
+
+<section class="newsletter">
+
+```
+<h2>
+    A Little Luxury in Your Inbox
+</h2>
+
+
+<p>
+
+    Subscribe to receive collection announcements,
+    special offers and sweet surprises from
+    Veloure Chocolates.
+
+</p>
+
+
+<div class="newsletter-form">
+
+    <input
+        type="email"
+        id="emailInput"
+        placeholder="Enter your email address"
+    >
+
+
+    <button onclick="subscribe()">
+        SUBSCRIBE
+    </button>
+
+</div>
+
+
+<div
+    id="newsletterMessage"
+    class="newsletter-message">
+</div>
+```
+
+</section>
+
+<!-- =====================================================
+     FOOTER
+===================================================== -->
+
+<footer id="contact">
+
+```
+<div class="footer-top">
+
+
+    <div class="footer-brand">
+
+        <h2>
+            VE<span>LOURE</span>
+        </h2>
+
+
+        <p>
+
+            Indulge in Luxury, One Bite at a Time.
+
+            Handcrafted chocolates created for
+            moments worth remembering.
+
+        </p>
+
+    </div>
+
+
+
+    <div class="footer-links">
+
+        <h3>
+            Explore
+        </h3>
+
+
+        <a href="#home">
+            Home
+        </a>
+
+
+        <a href="#collection">
+            Collections
+        </a>
+
+
+        <a href="#products">
+            Shop
+        </a>
+
+
+        <a href="#story">
+            Our Story
+        </a>
+
+
+        <a href="#team">
+            Our Team
+        </a>
+
+    </div>
+
+
+
+    <div class="footer-links">
+
+        <h3>
+            Connect
+        </h3>
+
+
+        <a href="#team">
+            Our Team
+        </a>
+
+
+        <a href="#contact">
+            Contact
+        </a>
+
+    </div>
+
+
+</div>
+
+
+<div class="footer-bottom">
+
+    © 2026 Veloure Chocolates.
+    All Rights Reserved.
+
+</div>
+```
+
+</footer>
+
+<!-- =====================================================
+     JAVASCRIPT
+===================================================== -->
+
+<script>
+
+
+    /* =====================================================
+       SHOPPING CART
+    ===================================================== */
+
+    let cart = [];
+
+
+    function addToCart(product) {
+
+        cart.push(product);
+
+        alert(
+            product +
+            " has been added to your Veloure shopping bag! 🍫"
+        );
+
+    }
+
+
+
+    /* =====================================================
+       NEWSLETTER
+    ===================================================== */
+
+    function subscribe() {
+
+        const emailInput =
+            document.getElementById("emailInput");
+
+
+        const message =
+            document.getElementById("newsletterMessage");
+
+
+        const email =
+            emailInput.value.trim();
+
+
+        const emailPattern =
+            /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
+
+
+        if (!emailPattern.test(email)) {
+
+            message.textContent =
+                "Please enter a valid email address.";
+
+            return;
+
+        }
+
+
+        message.textContent =
+            "You're successfully subscribed to Veloure Chocolates! 🍫✨";
+
+
+        emailInput.value = "";
+
+    }
+
+
+
+    /* =====================================================
+       SMOOTH SECTION SCROLL
+    ===================================================== */
+
+    function scrollToSection(sectionId) {
+
+        const section =
+            document.getElementById(sectionId);
+
+
+        if (section) {
+
+            section.scrollIntoView({
+                behavior: "smooth"
+            });
+
+        }
+
+    }
+
+
+
+    /* =====================================================
+       MOBILE MENU
+    ===================================================== */
+
+    function toggleMenu() {
+
+        const menu =
+            document.getElementById("mobileMenu");
+
+        menu.classList.toggle("active");
+
+    }
+
+
+    function closeMenu() {
+
+        const menu =
+            document.getElementById("mobileMenu");
+
+        menu.classList.remove("active");
+
+    }
+
+
+</script>
+
+</body>
+
+</html>
